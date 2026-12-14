@@ -1,0 +1,6 @@
+- [linctrl-desktop](https://github.com/sudzekai-web-os/linctrl-desktop)
+- [desktop-database-plugin](https://github.com/sudzekai-web-os/desktop-database-plugin)
+- [desktop-docker-plugin](https://github.com/sudzekai-web-os/desktop-docker-plugin)
+- [desktop-filesystem-plugin](https://github.com/sudzekai-web-os/desktop-filesystem-plugin)
+- [desktop-sysinfo-plugin](https://github.com/sudzekai-web-os/desktop-sysinfo-plugin)
+- [desktop-systemctl-plugin](https://github.com/sudzekai-web-os/desktop-systemctl-plugin)
